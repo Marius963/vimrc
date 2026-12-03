@@ -3,8 +3,8 @@
 Simple Windows _vimrc file to be used as a starting point for your own. Created by using other freely available files as a starting point with my modifications.
 
 Features:
- - Healthy defaults
- - Features popup on S-F1 (cancelled by timeout or Enter) listing modifications
+ - Reasonable defaults
+ - Features help popup on pressing S-F1 (cancelled by timeout or Enter) listing modifications
  - Few useful keyboard mappings using function keys and leader key
  - Plugged section with few useful plugins
  - Airline config including Tabs
